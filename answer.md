@@ -1,0 +1,21 @@
+VERDICT: PROVED
+
+hasLoss_of_pointwise proved
+sym_admissible proved
+sym_standard proved
+sym_anonymous proved
+sym_pointwise proved
+secondPrice_admissible proved
+secondPrice_standard proved
+secondPrice_hasLoss proved
+standard_loss_ge proved
+epsStd_eq proved
+Phi_two_tendsto proved
+epsStar_two proved
+knownF_two proved
+knownF_gap proved
+MN_rev_lead proved
+MN_least_loss proved
+ratio_tendsto proved
+epsStar_scaled_limits proved
+seller_thresholds proved
