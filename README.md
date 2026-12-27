@@ -1,6 +1,6 @@
 # Exact revenue loss for standard auctions in Lean 4
 
-For N ≥ 2 bidders with values in [0, 1], a second-price auction without a reserve attains the smallest normalized revenue loss among standard auctions, 1/(N−1). A standard auction can withhold the item but can award it only to a highest bidder. If the common marginal has mean μ, the guarantee is expected revenue of at least μ − (1−μ)/(N−1), whatever the dependence between bids. The recorded Lean 4 check passed. The proof was written and checked by AI agents; no person has reviewed it.
+For N ≥ 2 bidders with values in [0, 1] and a common marginal, the second-price auction without a reserve attains normalized loss 1/(N−1) among measurable, feasible, dominant-strategy incentive-compatible, ex-post individually rational standard direct mechanisms. A standard auction can withhold the item but can award it only to a highest bidder. If the common marginal has mean μ, the guarantee is expected revenue of at least μ − (1−μ)/(N−1), whatever the dependence between bids. The recorded Lean 4 check passed. The proof was written and checked by AI agents; no person has reviewed it.
 
 ## What is not shown
 
